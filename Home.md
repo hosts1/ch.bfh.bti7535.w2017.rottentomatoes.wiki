@@ -1,1 +1,6 @@
 Welcome to the ch.bfh.bti7535.w2017.rottentomatoes wiki!
+
+
+Python Example for IMDB Reviews:
+http://www.minvolai.com/files/sentiment_analysis.pdf
+
