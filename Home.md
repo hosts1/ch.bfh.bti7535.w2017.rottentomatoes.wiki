@@ -15,6 +15,7 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 ### Naive Bayer classifier
 * https://www.cs.waikato.ac.nz/ml/weka/
   * http://weka.sourceforge.net/doc.dev/weka/classifiers/bayes/NaiveBayes.html
+  * https://weka.wikispaces.com/Programmatic+Use
 
 ## features (pos or neg)
 positive and negative word list???
