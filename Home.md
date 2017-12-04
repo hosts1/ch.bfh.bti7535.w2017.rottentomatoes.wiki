@@ -11,6 +11,9 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 * make features -> positiveness or negativeness
 * classifier -> predict positivity
 
+## libraries
+* https://github.com/ptnplanet/Java-Naive-Bayes-Classifier
+
 ## features (pos or neg)
 positive and negative word list???
 
