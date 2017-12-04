@@ -11,6 +11,11 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 * make features -> positiveness or negativeness
 * classifier -> predict positivity
 
+# First steps
+* Features: Yannick
+* Pre-processing: Kevin
+* Classification: Silvan
+
 ## libraries
 ### Naive Bayer classifier
 * https://www.cs.waikato.ac.nz/ml/weka/
