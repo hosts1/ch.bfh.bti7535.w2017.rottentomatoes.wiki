@@ -15,5 +15,8 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 positive and negative word list???
 
 
-# feature ideas
+## feature ideas
 http://ceur-ws.org/Vol-917/SDAD2012_1_Gezici.pdf
+
+## feature selection
+https://asso-aria.org/coria/2012/273.pdf
