@@ -13,3 +13,7 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 
 ## features (pos or neg)
 positive and negative word list???
+
+
+# feature ideas
+http://ceur-ws.org/Vol-917/SDAD2012_1_Gezici.pdf
