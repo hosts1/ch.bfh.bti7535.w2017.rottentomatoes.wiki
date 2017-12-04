@@ -12,6 +12,7 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 * classifier -> predict positivity
 
 ## libraries
+### Naive Bayer classifier
 * https://github.com/ptnplanet/Java-Naive-Bayes-Classifier
 * https://www.cs.waikato.ac.nz/ml/weka/
   * http://weka.sourceforge.net/doc.dev/weka/classifiers/bayes/NaiveBayes.html
