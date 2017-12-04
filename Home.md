@@ -26,3 +26,6 @@ http://ceur-ws.org/Vol-917/SDAD2012_1_Gezici.pdf
 
 ## feature selection
 https://asso-aria.org/coria/2012/273.pdf
+
+## weka usage example
+https://weka.wikispaces.com/Programmatic+Use
