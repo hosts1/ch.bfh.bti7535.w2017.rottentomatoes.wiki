@@ -11,7 +11,7 @@
 Since we want to evaluate the result with the k=10 fold cross evaluation, we loop k times and do the following in every iteration:
 
 0. Set-up features and reviews
-1. Generate a new BagOfWord vocabulary and feed it all training revies
+1. Generate a new BagOfWord vocabulary and feed it all training data
 2. Process all test reviews (add DenseInstance, create a vocabulary vector, determine the feature values)
 3. Optimize the features using wekas AttributeSelection algorithm
 (4.) optionally: dump the instances as an .arff file for debugging purposes
