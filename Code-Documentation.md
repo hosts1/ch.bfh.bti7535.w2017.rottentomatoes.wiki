@@ -99,3 +99,5 @@ Current implementation:
                         toMap(Map.Entry::getKey, Map.Entry::getValue, (e1, e2) -> e2,
                                 LinkedHashMap::new));
 ```
+
+Important: ToWordVector is the counterpart of NGramVocabularyBuilder! Within ToWordVector, always use the same NGramTokenizer returned by `NGramVocabularyBuilder.getTokenizer()` to make sure they have the same dimension. Also make sure that the tokenization chain uses the exact same filters in both parts.
