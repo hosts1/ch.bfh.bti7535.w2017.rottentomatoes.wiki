@@ -17,3 +17,53 @@ public interface Pipe<T, U> {
 ```
 
 When building function chains, make sure that the order, in which you add the steps, makes sense regarding the argument types. Some prebuilt preprocessing require a plain string while others require an already tokenized `List<String>` and must be added after the tokenizer!
+
+# Features
+Add new features by calling the `addFeature` method on the `Features` object and pass it a Feature object.
+
+There are currently 3 Feature-types:
+
+* NominalFeature
+* NummericFeature
+* BagOfWordFeature (is used internally by the BagOfWord model)
+
+The nummericFeature requires the following arguments:
+* a name (which will be the name of the resulting weka attribute)
+* a lambda expression that receives the review text as a string and returns a double that determins the features value
+
+Example of a feature that simply counts the length of the review:
+
+```
+ // Review-Length-Feature
+ this.addFeature(new NummericFeature("reviewLengthFeature",
+     (review) -> {
+        return (double) review.length();
+     }
+ ));
+```
+
+Within the function, you can use chains as mentioned above, to describe the feature.
+
+When adding new feature types, make sure they extend from the abstract base class ``Feature`:
+
+```
+public abstract class Feature<T> {
+   public Attribute attr;
+   public String name;
+   public Function<String, T> fxDetermine;        // this function will calculate the value of a feature
+
+   public Feature(String name, Function<String, T> fx){
+       this.name = name;
+       this.fxDetermine = fx;
+   }
+
+    public void addToFeatureVector(ArrayList vec){
+        vec.add(this);
+    }
+    public T determineValue(String review){
+        return fxDetermine.apply(review);
+    }
+}
+```
+
+For example:
