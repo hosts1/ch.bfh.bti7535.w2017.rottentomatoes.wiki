@@ -82,3 +82,20 @@ Within the `process` function, make sure to first check if the input is present 
 
         // add the result to the cache:
         this.cache.put(input.hashCode(), res);
+
+# Vocabulary Generation
+Current implementation:
+* For every training review, iterate through all the tokens, 
+* Check if the token has an absolute polarity of >= 0.25 according to SentiWordNet, if yes, add it to the vocabulary
+* Order the vocabulary by the number of occurrences and limit it to n words
+
+```
+    public Map<String, Integer> sortAndLimit(Map<String, Integer> map, int n){
+        return map.entrySet()
+                .stream()
+                .sorted(Collections.reverseOrder(Map.Entry.comparingByValue()))
+                .limit(n)
+                .collect(
+                        toMap(Map.Entry::getKey, Map.Entry::getValue, (e1, e2) -> e2,
+                                LinkedHashMap::new));
+```
