@@ -10,8 +10,10 @@ PipelineFactory<String, List<String>> preprocessingChain = PipelineFactory
 
 New steps can be easily added by implementing the following interface:
 
-public interface Pipe<T, U> {`
-    `public U process(T input) throws Exception;`
-`}`
+```
+public interface Pipe<T, U> {
+    public U process(T input) throws Exception;
+}
+```
 
 When building function chains, make sure that the order, in which you add the steps, makes sense regarding the argument types. Some prebuilt preprocessing require a plain string while others require an already tokenized `List<String>` and must be added after the tokenizer!
