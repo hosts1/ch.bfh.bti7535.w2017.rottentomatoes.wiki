@@ -100,4 +100,4 @@ Current implementation:
                                 LinkedHashMap::new));
 ```
 
-Important: ToWordVector is the counterpart of NGramVocabularyBuilder! Within ToWordVector, always use the same NGramTokenizer returned by `NGramVocabularyBuilder.getTokenizer()` to make sure they have the same dimension. Also make sure that the tokenization chain uses the exact same filters in both parts.
+Important: ToWordVector is the counterpart of NGramVocabularyBuilder! Within ToWordVector, always use the same NGramTokenizer returned by `NGramVocabularyBuilder.getTokenizer()` to make sure they have the same dimension. Also make sure that the tokenization chain uses the exact same preprocessing filters in both parts.
