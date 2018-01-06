@@ -27,4 +27,11 @@ PipelineFactory<ClassifierArguments, Double> naiveBayesChain = PipelineFactory
     .append(dumpToArffFile)                 // save BoW features (after optimization) to disc for debugging
     .append(classifyNaiveBayes)             // naive bayes classification
     .append(evaluateClassifier);            // evaluate model
+
+naiveBayesChain.run(chainArgs)
 ```
+
+The ClassifierArguments object serves as a container for transporting data through the chain, for example the reviews, features, weka instances etc., and holds some variables as configuration input, for example:
+
+- vectorSize --> the maximum number of words of the vocabulary
+- k --> the current iteration of the k-cross-fold evaluation, required to fetch stratisfied reviews from the collection
