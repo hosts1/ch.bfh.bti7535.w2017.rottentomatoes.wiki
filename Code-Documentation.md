@@ -66,3 +66,19 @@ public abstract class Feature<T> {
 }
 ```
 
+# Preprocessing & caching
+When writing new preprocessing / Processing steps, it's important to write caches because all features are initially passed the unprocessed review text and might require different pre-processing to be done to it. However, some pre-processing steps might be performed multiple times on the same input and should be cached. 
+
+Example of the posTagger, which returns a `Pair` of two String-lists:
+
+```ConcurrentMap<Integer, Pair<List<String>, List<String>>> cache = new ConcurrentHashMap();```
+
+Within the `process` function, make sure to first check if the input is present in the cache:
+
+        if(this.cache.containsKey(input.hashCode()))
+            return this.cache.get(input.hashCode());
+
+        // do the processing if not cached
+
+        // add the result to the cache:
+        this.cache.put(input.hashCode(), res);
