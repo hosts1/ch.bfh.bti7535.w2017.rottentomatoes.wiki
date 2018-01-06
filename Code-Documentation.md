@@ -67,7 +67,7 @@ public abstract class Feature<T> {
 ```
 
 # Preprocessing & caching
-When writing new preprocessing / Processing steps, it's important to write caches because all features are initially passed the unprocessed review text and might require different pre-processing to be done to it. However, some pre-processing steps might be performed multiple times on the same input and should be cached. 
+When writing new preprocessing / Processing steps, it's important to write caches because all features are initially passed the unprocessed review text and might require different pre-processing to be done to it. However, some pre-processing steps might be performed multiple times on the same input and should therefore be cached for performance reasons. 
 
 Example of the posTagger, which returns a `Pair` of two String-lists:
 
