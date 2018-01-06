@@ -11,26 +11,23 @@ http://www.minvolai.com/files/sentiment_analysis.pdf
 * make features -> positiveness or negativeness
 * classifier -> predict positivity
 
-# First steps
-* Features: Yannick
-* Pre-processing: Kevin
-* Classification: Silvan
+# Team
+* Pre-Processing: Yannick
+* BagOfWord model & Features: Kevin
+* Classification & Weka: Silvan
 
 ## libraries
-### Naive Bayer classifier
-* https://www.cs.waikato.ac.nz/ml/weka/
-  * http://weka.sourceforge.net/doc.dev/weka/classifiers/bayes/NaiveBayes.html
-  * https://weka.wikispaces.com/Programmatic+Use
+  * WEKA
+  * Lucence Tokenizer
+  * opennlp maxEntropyPosTagger
 
-## features (pos or neg)
-positive and negative word list???
-
+## features
+  * Average review polarity
+  * Average review purity
+  * Review length
+  * Number of words with high sentiment score
+  * Word occurrences (BagOfWord)
 
 ## feature ideas
 http://ceur-ws.org/Vol-917/SDAD2012_1_Gezici.pdf
-
-## feature selection
 https://asso-aria.org/coria/2012/273.pdf
-
-## weka usage example
-https://weka.wikispaces.com/Programmatic+Use
