@@ -66,4 +66,3 @@ public abstract class Feature<T> {
 }
 ```
 
-For example:
