@@ -125,7 +125,8 @@ Within the `process` function, make sure to first check if the input is present 
 # Vocabulary Generation
 Current implementation:
 * For every training review, iterate through all the tokens, 
-* Check if the token has an absolute polarity of >= 0.25 according to SentiWordNet, if yes, add it to the vocabulary
+* Check if the token has an absolute polarity of >= 0.25 according to SentiWordNet, if yes, add it to the positive or negative hashMap
+* Merge both HashMaps into a single HashMap
 * Order the vocabulary by the number of occurrences and limit it to n words
 
 ```
