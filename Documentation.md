@@ -19,11 +19,12 @@ Since we want to evaluate the result with the k=10 fold cross evaluation, we loo
 6. Evaluate the model using the test reviews
 
 ```
-         .start(generateNewBagOfWordsModel)      // generate new BoW vocabulary, add features for every NGram
-                .append(trainModel)                     // determine feature values for every review document and create weka instances
-                .append(processDocuments)               // determine feature values for every review document and create weka instances
-                .append(optimizeAttributes)             // use wekas AttributeSelection algorithm to remove redundant features
-                .append(dumpToArffFile)                 // save BoW features (after optimization) to disc for debugging
-                .append(classifyNaiveBayes)             // naive bayes classification
-                .append(evaluateClassifier);            // evaluate model
+PipelineFactory<ClassifierArguments, Double> naiveBayesChain = PipelineFactory
+    .start(generateNewBagOfWordsModel)      // generate new BoW vocabulary, add features for every NGram
+    .append(trainModel)                     // determine feature values for every review document and create weka instances
+    .append(processDocuments)               // determine feature values for every review document and create weka instances
+    .append(optimizeAttributes)             // use wekas AttributeSelection algorithm to remove redundant features
+    .append(dumpToArffFile)                 // save BoW features (after optimization) to disc for debugging
+    .append(classifyNaiveBayes)             // naive bayes classification
+    .append(evaluateClassifier);            // evaluate model
 ```
